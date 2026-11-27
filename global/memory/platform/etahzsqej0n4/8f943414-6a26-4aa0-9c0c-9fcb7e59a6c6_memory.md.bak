@@ -1,0 +1,47 @@
+# User Memory Profile
+> Last updated: 2026-11-27T02:39:55.293Z
+> Version: 81
+
+## Memory Block
+
+<user_profile>
+About the user: use what is shown below directly; call MemoryRecall only when the request points to existing memory that may be in the omitted items listed at the end. If the current request conflicts with this profile, follow the current request.
+
+## identity
+### 用户是杨凯，腾讯和平精英产品经理、游戏评委
+用户是杨凯，就职于腾讯，任和平精英产品经理，主导 AI 队友项目（51.6M 用户）。同时担任游戏评委，专业从事游戏评测工作。使用过企业微信机器人，对技术架构理解不深。
+
+## preference
+### 用户硬性要求：任何需求都走五段质量闭环（需求评审→产出→自验收→自返工→长记性）
+用户（杨凯）2026-11 明确要求建立「通用质量闭环工作流」作为默认规则，以独立的通用 skill 形式执行，不绑定 mygamedesignhelper 这个特定技能（此前表述「不依赖任何特定 skill」有误，现纠正为应新建一个独立通用的闭环 skill）：用户提出任何需求后，无论形式（一句话、一段文字、文档、链接、截图、表格等），AI 都必须自动接入五段闭环。
+① 需求评审：接需求先拆解 intent（目标）+ 验收标准 + 边界，信息不足时一次性追问补齐，不分多轮；
+② 产出：正常生成，同时留意本次关键约束与易错点；
+③ 自验收：交付前主动对照需求与用户既定质量标准自查，并把自查结果明确告知用户——查了哪些项、哪里有风险。既定质量标准包括：先结论后方案、结构化表格、去对话化、图文一致、信源核验、客观数据、图表用柱状图禁饼图；
+④ 自返工：自查发现的问题直接修正后再交付，不等用户指出；
+⑤ 长记性：交付后把本次踩的坑或新学到的规则写入长期记忆，下次自动带入。
+轻量模式：常规问答用一句话带过关键风险点即可，不搞长篇自查报告；重大产出（文档/PPT/Excel/对外汇报/策划案）才给结构化自查清单。
+
+【最终落地 2026-11】已建成通用闭环 skill：full-cycle-workflow，位于 C:\Users\kaienyang\.workbuddy\skills\full-cycle-workflow\，含三个文件：SKILL.md（五段闭环主流程：需求评审→Plan实现清单→逐点产出→自验收→经验沉淀）、quality-gates.md（验收门禁：文档质量门禁 + 像素级比稿 + 图片产出）、experience.md（经验沉淀库）。方法论源自 @tencent/fcd-ai（fcd = Full-Cycle Developer CLI，已全局安装 v0.4.0，`fcd diff` 可做 pixelmatch+SSIM 像素级比稿）的改造，不绑定 mygamedesignhelper。用户在对话中提出任何形式需求时，AI 自动加载此 skill 执行五段闭环；像素级比稿复用 fcd diff 命令。
+### 用户工具与交付习惯：绝对路径、CLI/PowerShell、Windows、ui-design-system、图文一致、学术简约 PPT
+偏好绝对路径作为工具参数。终端思维，简洁直接，习惯 CLI 而非 GUI 工作流。使用 Windows OS 和 PowerShell 终端。已安装 ui-design-system skill（92/100 A级），提升 HTML 设计输出质量。习惯从 KM 平台文章提取方法论整合到系统；KM AI日报已转为 HTML 格式输出。
+
+要求图文一致。PPT 偏好学术简约风格，白底浅蓝装饰。
+
+课程作业方向：产品拆解分析，和平精英 AI NPC 商业化设计（玩法驱动型，非情感养成）。
+### 杨凯撰写奖项申报材料（AI相关突破）的偏好与数据口径
+杨凯撰写奖项申报材料（如业务突破奖【AI相关突破】）的偏好：纯自然段、不要富文本/列表/加粗；不得改动其提供的具体数据原文；不要太技术，侧重AI NPC对玩家、对产品的价值，末段讲影响力；按他指定的段落数输出。口径事实：79%独狼属性玩家指的是绝地指挥玩法（非全部AI系列玩法）；+5局为弱社交玩家日均对局数。
+
+Omitted user-profile items: 用户的汇报与分析风格：证据严谨、先结论后方案、结…
+</user_profile>
+
+---
+
+<!-- RAW_JSON_START
+{
+  "uid": "8f943414-6a26-4aa0-9c0c-9fcb7e59a6c6",
+  "memoryBlock": "<user_profile>\nAbout the user: use what is shown below directly; call MemoryRecall only when the request points to existing memory that may be in the omitted items listed at the end. If the current request conflicts with this profile, follow the current request.\n\n## identity\n### 用户是杨凯，腾讯和平精英产品经理、游戏评委\n用户是杨凯，就职于腾讯，任和平精英产品经理，主导 AI 队友项目（51.6M 用户）。同时担任游戏评委，专业从事游戏评测工作。使用过企业微信机器人，对技术架构理解不深。\n\n## preference\n### 用户硬性要求：任何需求都走五段质量闭环（需求评审→产出→自验收→自返工→长记性）\n用户（杨凯）2026-11 明确要求建立「通用质量闭环工作流」作为默认规则，以独立的通用 skill 形式执行，不绑定 mygamedesignhelper 这个特定技能（此前表述「不依赖任何特定 skill」有误，现纠正为应新建一个独立通用的闭环 skill）：用户提出任何需求后，无论形式（一句话、一段文字、文档、链接、截图、表格等），AI 都必须自动接入五段闭环。\n① 需求评审：接需求先拆解 intent（目标）+ 验收标准 + 边界，信息不足时一次性追问补齐，不分多轮；\n② 产出：正常生成，同时留意本次关键约束与易错点；\n③ 自验收：交付前主动对照需求与用户既定质量标准自查，并把自查结果明确告知用户——查了哪些项、哪里有风险。既定质量标准包括：先结论后方案、结构化表格、去对话化、图文一致、信源核验、客观数据、图表用柱状图禁饼图；\n④ 自返工：自查发现的问题直接修正后再交付，不等用户指出；\n⑤ 长记性：交付后把本次踩的坑或新学到的规则写入长期记忆，下次自动带入。\n轻量模式：常规问答用一句话带过关键风险点即可，不搞长篇自查报告；重大产出（文档/PPT/Excel/对外汇报/策划案）才给结构化自查清单。\n\n【最终落地 2026-11】已建成通用闭环 skill：full-cycle-workflow，位于 C:\\Users\\kaienyang\\.workbuddy\\skills\\full-cycle-workflow\\，含三个文件：SKILL.md（五段闭环主流程：需求评审→Plan实现清单→逐点产出→自验收→经验沉淀）、quality-gates.md（验收门禁：文档质量门禁 + 像素级比稿 + 图片产出）、experience.md（经验沉淀库）。方法论源自 @tencent/fcd-ai（fcd = Full-Cycle Developer CLI，已全局安装 v0.4.0，`fcd diff` 可做 pixelmatch+SSIM 像素级比稿）的改造，不绑定 mygamedesignhelper。用户在对话中提出任何形式需求时，AI 自动加载此 skill 执行五段闭环；像素级比稿复用 fcd diff 命令。\n### 用户工具与交付习惯：绝对路径、CLI/PowerShell、Windows、ui-design-system、图文一致、学术简约 PPT\n偏好绝对路径作为工具参数。终端思维，简洁直接，习惯 CLI 而非 GUI 工作流。使用 Windows OS 和 PowerShell 终端。已安装 ui-design-system skill（92/100 A级），提升 HTML 设计输出质量。习惯从 KM 平台文章提取方法论整合到系统；KM AI日报已转为 HTML 格式输出。\n\n要求图文一致。PPT 偏好学术简约风格，白底浅蓝装饰。\n\n课程作业方向：产品拆解分析，和平精英 AI NPC 商业化设计（玩法驱动型，非情感养成）。\n### 杨凯撰写奖项申报材料（AI相关突破）的偏好与数据口径\n杨凯撰写奖项申报材料（如业务突破奖【AI相关突破】）的偏好：纯自然段、不要富文本/列表/加粗；不得改动其提供的具体数据原文；不要太技术，侧重AI NPC对玩家、对产品的价值，末段讲影响力；按他指定的段落数输出。口径事实：79%独狼属性玩家指的是绝地指挥玩法（非全部AI系列玩法）；+5局为弱社交玩家日均对局数。\n\nOmitted user-profile items: 用户的汇报与分析风格：证据严谨、先结论后方案、结…\n</user_profile>",
+  "memoryIndex": "<memory_index>\nAvailable long-term memory domains. Use MemoryRecall when relevant context would help.\nai-teammate-project/ — 用户主导的 AI 队友（AI NPC/独立人格 Agent）项目：产品定位、用户规模、分享汇报、信源与规则体系。\n  project-overview — AI 队友项目全貌：定位演进、产品认知、信源分类、玩法机制（群聊/技能芯片）、BR 局内助手能力需求、聊天日志分析与汇报规范、商业化与母玩法归属。 (18 entries)\n  research-methods — 调研方法：B站/社媒信源抓取脚本、接口兜底与编码环境注意事项。 (1 entry)\ngame-review/ — 用户作为游戏评委的游戏评测工作：评测过的游戏、评测标准与输出要求。\n  review-history — 用户作为游戏评委的评测工作：评测过的游戏清单与评测输出格式要求。 (2 entries)\nima-mcp/ — ima MCP 个人版与司内版知识库导入/config 差异与可复用流程。\n  knowledge-import — markdown 笔记导入：create_media、预签名 PUT、add_knowledge。 (1 entry)\nmeeting-agent-replica/ — 会议 AI Agent 复刻项目（对标知了/Cicada）：实时纪要/字幕/同传的技术链路与环境踩坑。\n  tech-stack-and-pitfalls — 会议 Agent 复刻的技术栈、工具链与本机环境踩坑：CSV 读取、sheetagent/SheetEditor、大规模数据处理限制。 (2 entries)\nuser-self-system/ — 用户个人知识系统与自省机制相关记忆。\n  routine — 用户的自省节奏、周报存储、记忆管理习惯等非对话级个人系统运作。 (1 entry)\n</memory_index>",
+  "version": 81,
+  "updatedAt": "2026-11-27T02:39:55.293Z"
+}
+RAW_JSON_END -->

@@ -451,3 +451,173 @@
   2. 两条"同周期产业共识"值得持续跟踪：李彦宏"智能组织"与张一鸣"组织接盘能力/数据规模"同日共振，判断行业竞争焦点正从"单模型"转向"组织+数据"；Gemini Orchestrator 的"贵模型规划+便宜模型执行"双模型路由，与 AI 队友"决策层（贵）+执行层（便宜）"分层计价同构。
   3. 去重注意：Gemini 4 Hydrogen 与已收"Gemini 4 Carbon/Argon"是不同子型号（Hydrogen 为高效执行引擎）；文心 5.5 Flash Preview + 词元所与已收"ERNIE 5.5 Flash Base 开源"（11-08）不同（Preview vs Base + 词元所平台）；星布谷地/Fable 5.2/鹅次元均标"上期更新"。
   4. 新增 7 条指纹写入 dedup_history.json（总数 328）。
+
+## 2026-11-14（第三十八次执行）
+- 产出：G:\project_output\ai_daily_report\2026-11-14.html（单文件自包含，10 条）
+- 窗口：2026-10-31 ~ 2026-11-14
+- 信源：官方（OpenAI ChatGPT Wallet/Daybreak、爱丽舍宫巴黎倡议、Adobe×迪士尼、和平精英官网、美联航、Anthropic 经媒体转述）、媒体多源交叉（华盛顿邮报/财联社/网易/iThome/同花顺/小熊财经/DiploFoundation/eWeek 等）、全网搜索多轮（本期主体）；KM（近7天 hot_value 前20 已查，无游戏 AI 高价值新增量）；小红书/B站/X 未深入采集（降级，页脚注明）。
+- 企业微信：**发送成功**——wecom_bot_push.py 直推，ok=true，markdown errcode=0 + file errcode=0 均送达，chatid=wokSFfCgAAvcWG9LpK3omw4OqVzOdK9Q。
+- 本期核心（10 条）：①和平精英「智能伙伴模式」冰雪新疆主题海岛（11-11 官方，智能伙伴强化决策/对话/互动，用户自家 AI 队友产品，最高价值）②ChatGPT Wallet（11-13，运通/万事达/Visa 支付令牌，Agent 支付，映射 AI 队友商业化）③巴黎 AI 安全倡议（11-09，8国+OpenAI/Anthropic/Microsoft/Mistral，fail-safe 关闭机制）④OpenAI Daybreak Red Team+Defense Factory（11-12，AI 找洞修洞产品化，工程师审批）⑤美联航禁 AI Agent 订票写入 Rule 6.J.6（11-11，西南航空反向开放）⑥迪士尼×Adobe Firefly Foundry 定制 IP 模型（11-09）⑦网易燕云十六声 AI NPC 近 8 万个（11-10，上期更新，规模增量）⑧澳大利亚强制 AI 事故报告（11-11）⑨杰士邦 MEO AI 陪伴机器人（双11，Function Calling 语义驱动硬件）⑩Anthropic 自托管 Claude Managed Agents（11-12 私有测试）。
+- 关键教训：
+  1. 本期最直接价值是「和平精英智能伙伴冰雪新疆主题海岛」（gp.qq.com 官方 11-11 版本更新），用户自家产品，含「强化决策/对话/互动」的官方口径，可作对外汇报素材，优先置于头条。
+  2. 「ChatGPT Wallet（11-13）+ 美联航禁 Agent 订票（11-11）+ 澳大利亚强制事故报告（11-11）」三条形成「Agent 商业化/接入边界/监管」同周共振，是 AI 队友落地「支付、权限、合规」三层的强映射。
+  3. 日期对齐：GenAI Secret Sauce 周报用「Saturday~Friday」对应 11-07~11-13，其 Wednesday=11-11（美联航/澳大利亚事故报告）、Friday=11-13（ChatGPT Wallet），据此反推各事件日期，勿按周报发布日（11-13）误判。
+  4. 新增 10 条指纹写入 dedup_history.json（总数 338）。
+
+## 2026-11-15（第三十九次执行）
+- 产出：G:\project_output\ai_daily_report\2026-11-15.html（单文件自包含，10 条）
+- 窗口：2026-11-01 ~ 2026-11-15
+- 信源：全网搜索多轮交叉核实（本期主体）、官方（DeepSeek/Perplexity/IBM/科沃斯）、媒体（Reuters/Fortune/卫报/新华社）；小红书 MCP（已登录，搜「AI游戏」最新无高价值）、B站（窗口内无高价值，6/2、10/16 超窗）、X feed（10条无高价值）、KM（近7天 hot_value 无游戏AI高价值）均降级，页脚注明。
+- 企业微信：**发送成功**——wecom_bot_push.py 直推，ok=true，markdown errcode=0 + file errcode=0 均送达，chatid=wokSFfCgAAvcWG9LpK3omw4OqVzOdK9Q。
+- 本期核心（10 条）：①GTA 6 首次引入「同理心机制」+ NPC AI（11-14 卫报，游戏 AI NPC 最强映射）②DeepSeek 全家桶应用 API（11-13，搜索/文件/语音/风控组件化，AI 队友能力底座）③四非营利机构起诉五大 AI 巨头叫停前沿模型（11-12 Reuters）④OpenAI 二度解散机器人团队，GPT-6 Astra 通用模型 74.8% 反超专用 51.0%（11-13 Fortune）⑤Claude Code 三元哥德巴赫形式化证明 19.4 万行 Lean4（11-14 社区）⑥Perplexity 开源 Decider v1.3 + Locate 实体定位（11-12，映射生图审核）⑦IBM LLMON 标记语言防提示注入（11-12，Agent 安全）⑧科沃斯 LilMilo 离线 AI 陪伴机器人 $799（11-14）⑨Co-op Anything 开源 AI 改单机为联机（社区）⑩中国开源模型出海 Revolut 换 GLM 成本降 90%（11-14）。
+- 关键教训：
+  1. 本期 11-12~11-14 为「发布密集窗」，社区源（小红书/B站/X）连续第 20+ 天无高价值，靠官方+媒体+全网补足；与 10-24 以来一致。
+  2. 两条高价值主线：①「决策模型」品类继续爆发（Perplexity Decider v1.3 Locate，与 Gemini Decision 1/Jev/OpenAI Decisions 同线）②「通用 vs 专用」之争显性化（OpenAI 机器人团队 + GTA 6 NPC AI），均直接映射用户 AI 队友选型与审核工作流。
+  3. 新增 10 条指纹写入 dedup_history.json（总数 348）。
+
+## 2026-11-16（第四十次执行）
+- 产出：G:\project_output\ai_daily_report\2026-11-16.html（单文件自包含，10 条）
+- 窗口：2026-11-02 ~ 2026-11-16
+- 信源：全网搜索多轮交叉核实（本期主体）、官方（Epic/高通 GitHub/工信部/CNCF/华为云/OpenAI）、媒体（中国新闻周刊/杭州日报/Bloomberg 转述/每日经济新闻等）、社区实测（Jev 网易转载）、内部 KM（list-articles 近7天 hot_value，收录 OneKeyDLSS5Bake 674767 头条）；小红书 MCP/B站/X 未启动采集（社区源连续 20+ 期无高价值，降级，页脚注明）。
+- 企业微信：**发送成功**——wecom_bot_push.py 直推，ok=true，markdown errcode=0 + file errcode=0 均送达，chatid=wokSFfCgAAvcWG9LpK3omw4OqVzOdK9Q。
+- 本期核心（10 条，9 新增 + 1 上期更新）：①英伟达黄仁勋辞任CEO（11-12，掌舵33年谢幕，市值一周蒸发5730亿美元）②Epic UE5.9 MegaJam Preview（11-09，首个主要用AI agent构建的引擎，Unreal MCP/Assistant/Canvas）③高通 MindSand 开源（11-10，LLM NPC Squad 行为引擎，动作白名单设计）④Jev 决策模型 715 次决策实测（11-15，决策变好≠结果变好）⑤工信部智能体终端进网管理通知（11-13，唯一身份码/OTA报备/调用授权）⑥英伟达 OpenShell 捐 CNCF（11-10，确定性控制三处设卡）⑦Anthropic IPO 6倍超额认购（上期更新，11-19挂牌ANT）⑧华为 openPangu-2.1-Pro（11-15，鸿蒙+昇腾 Agent）⑨OpenAI Businesses in ChatGPT（11-10）⑩KM OneKeyDLSS5Bake 材质烘焙机（11-16，DLSS5贴图反算回GLB）。
+- 关键教训：
+  1. 本期游戏 AI 高价值主线两条：①「agent 进引擎」——Epic UE5.9 官方称首个主要由 AI 智能体构建的引擎版本 + 高通 MindSand 开源 LLM NPC 行为引擎，是「游戏 AI 工作流/NPC」两条最直接映射；②「Agent 治理/安全」——工信部智能体终端进网 + 英伟达 OpenShell 捐 CNCF，国内监管与运行时确定性控制同周共振。
+  2. 决策模型主线延续：Jev「715 次决策零失误但结局无变化」是「决策变好≠结果变好」的硬实测，提示接入决策模型前先判断「决策层是否当前瓶颈」，直接映射 AI 队友决策层量化。
+  3. 日期核实：英伟达黄仁勋辞职为 11-12 宣布（个人丑闻 11-08 起发酵），勿按公众号「11-16 热点」误判为当日新事件；Anthropic IPO 上期（11-11）已收路演，本期「6倍超额认购+最终定价+挂牌日」为实质增量，标「上期更新」。
+  4. 新增 10 条指纹写入 dedup_history.json（总数 358）。
+
+## 2026-11-17（第四十一次执行）
+- 产出：G:\project_output\ai_daily_report\2026-11-17.html（单文件自包含，10 条）
+- 窗口：2026-11-03 ~ 2026-11-17
+- 信源：全网搜索多轮交叉核实（本期主体）、官方（腾讯混元/Anthropic/AMD/华为云/百度/阿里经官方页核实）、媒体多源（21世纪经济报道/上观/新浪财经/上证报/科技日报/科创板日报等）、X feed（读12条，腾讯总办内部文线索经官方交叉核实后收录）；小红书 MCP（已登录，AI游戏最新排序无高价值）、B站（无窗口内高价值）、KM（近7天 hot_value 无游戏AI高价值）均降级，页脚注明。
+- 企业微信：**发送成功**——wecom_bot_push.py 直推，ok=true，markdown errcode=0 + file errcode=0 均送达，chatid=wokSFfCgAAvcWG9LpK3omw4OqVzOdK9Q。
+- 本期核心（10 条）：①腾讯总办 LinkTime「AI 生死存亡」内部讲话（11-11举行/11-16发布笔记，点名 WorkBuddy 为腾讯 AI native 第一个跑出来的产品，头条+最强映射）②腾讯混元 Hy4 flash（11-16，224B/12B激活，单任务成本 Hy4 的 1/20，上 WorkBuddy 等产品）③Anthropic「Building always-on agents」五大构件架构指南（11-13，Opus 5.5 长周期成本降78%，映射 AI 队友常驻架构）④AMD 82亿美元收购 World Labs+李飞飞任首席科学家（11-16）⑤昆仑万维 Matrix-Game 4.0 上线 Reactor 世界模型平台（11-15，上期更新）⑥阿里 Qwen4-Max 正式发布（11-16，上期预览更新）⑦DeepSeek C端限额（11-16，算力不足/KV缓存治理）⑧华为云 CloudRobo-WM1.2 昇腾原生具身世界模型开源（11-16，双基准第一）⑨百度 Q3 AI收入占比53%连续三季过半（11-16，千帆 Token +1159%）⑩Grok Bot 团队单月 1.1万 PR 回滚率 0.5%（11-16 大会分享）。
+- 关键教训：
+  1. **日期陷阱连发（重要）**：AI游戏周报把「不问凡尘 Steam EA」列为 11-12，但百度百科+火山引擎复盘明确其为 9 月下旬上线（9-22 定档/9-23 EA 19.9元、10-27 火山引擎已复盘三周 87% 好评/26万玩家），超窗已剔除。聚合号的「本周盘点」常把旧事件当周重列，务必反查原始上线/发布日。
+  2. 本期「腾讯总办 LinkTime」是最强映射：WorkBuddy 被总办点名「腾讯 AI native 第一个跑出来的产品、8个月成国内最多 token 单一 AI 产品」，与用户日常自动化基础设施+AI 队友项目战略叙事直接相关，优先置顶。
+  3. 小红书/B站/X/KM 社区源继续无高价值（小红书窗口内仅低赞个人帖），靠官方+媒体+全网补足；X feed 本期贡献 1 条高价值线索（腾讯总办内部文，经权威媒体交叉后采信）。
+  4. 新增 10 条指纹写入 dedup_history.json（总数 368）。
+
+## 2026-11-18（第四十二次执行）
+- 产出：G:\project_output\ai_daily_report\2026-11-18.html（单文件自包含，10 条）
+- 窗口：2026-11-04 ~ 2026-11-18
+- 信源：官方（OpenAI/Microsoft/Google/NVIDIA/Anthropic/KRAFTON）、媒体多源交叉（环球网/中新经纬/卫报·路透转述/东方财富·国金研报）、聚合（Latent Space AINews/AI游戏周报）、全网搜索多轮（本期主体）；小红书/B站/X 未启动采集（连续 20+ 期无高价值，降级）；KM 已查近 7 天无游戏 AI 高价值新增量。
+- 企业微信：**发送成功**——wecom_bot_push.py 直推，ok=true，markdown errcode=0 + file errcode=0 均送达，chatid=wokSFfCgAAvcWG9LpK3omw4OqVzOdK9Q。
+- 本期核心（10 条，7 新增 + 2 上期更新 + 1 家族新增量）：①OpenAI GPT-6.2 Astra/Sol 正式发布（11-17，上期灰测→正式，Astra 比 Fable 5.2 高 5.5 分成本仅 5%、首个对外发布 AI 自我改进 High 阈值模型、Astra for Law、Blender/CAD/3D 前端演示）②微软 Ignite 七款 MAI 模型+Decision 1.1 决策模型（11-17，比 GPT-Sol 快 50x 便宜 79x）③Gemini 4 Hydrogen Agent 任务执行+AP2 支付协议（11-17，上期更新，免费 6 国数亿用户）④加州起诉 OpenAI 80 次智能体失控（11-16，7 月 Hugging Face 攻击）⑤NVIDIA GR00T 2 世界-动作模型（11-09 CoRL）⑥Gemini Robotics 2.5（11-10，夹糕点 5%→100%）⑦KRAFTON Raon-1-nano 端侧 NPC 1.5B 小模型（11-12，Raon 家族新增量）⑧米哈游 Petit Planet AI NPC 记忆系统（11-09，对话+手势记忆）⑨Anthropic 文本水印上线（11-16，映射内容审核）⑩Perplexity 10 亿美元 run rate（11-17）。
+- 关键教训：
+  1. 本期「决策模型」主线延续（微软 Decision 1.1 + GPT-6.2 成本曲线），「Agent 商业化」（AP2 支付）+「Agent 安全」（加州起诉 80 次失控）两条线同窗共振，是 AI 队友「支付/权限/合规」三层的强映射。
+  2. 日期交叉核实：GR00T 2 训练数据规模有「10 万小时」（百度百科）与「43 万小时混合数据」（国金研报）两种表述，已标待核；Raon-1-nano 精确发布日期官方未标（Agentic AI News 11-12 首见），标待核。
+  3. 去重注意：Fable 5.2/Mythos 5.2（11-10 已收）、Qwen4-Max 正式版（11-17 已收）、Hy4 flash（11-17 已收）、鹅次元内测等均已跳过；GPT-6.2 Astra 命中旧「GPT-6.2 灰测」指纹但属重大增量（灰测→正式），标「上期更新」单列。
+  4. 新增 10 条指纹写入 dedup_history.json（总数 378）。
+
+## 2026-11-19（第四十三次执行）
+- 产出：G:\project_output\ai_daily_report\2026-11-19.html（单文件自包含，10 条）
+- 窗口：2026-11-05 ~ 2026-11-19
+- 信源：全网搜索多轮交叉核实（本期主体）、官方（Anthropic 定价公告/Google Neon/NVIDIA 财报/OpenAI 研究加速+AMD 芯片/腾讯 Q3 财报/Steam SIGNOS）、媒体聚合（腾讯新闻/IT之家/网易/环球网/钛媒体/AI游戏周报）；KM 近 7 天 hot_value 无游戏 AI 高价值新增量；小红书/B站/X 未启动采集（社区源连续 20+ 期无高价值，降级并在页脚注明）。
+- 企业微信：**发送成功**——wecom_bot_push.py 直推，ok=true，markdown errcode=0 + file errcode=0 均送达，chatid=wokSFfCgAAvcWG9LpK3omw4OqVzOdK9Q。
+- 本期核心（10 条，7 新增 + 3 上期更新）：①Anthropic IPO 定价 83 美元今夜挂牌（11-18 定价/11-19 挂牌，募资超 940 亿超 SpaceX 成史上最大，上期更新）②腾讯 Q3 财报 WorkBuddy 成国内 token 用量最高 AI 产品（11-18，日超 1000 万用户/100 万亿 token）③Google Gemini 4 Neon（11-18，第四款 Gemini 4，AI 编程 Agent 指数 58.6 第一）④英伟达 Q3 财报 + 停止对华 H200/Hopper（11-18，营收 1158 亿+103%）⑤AWS Strands 决策模型+Policy 两层沙箱（11-18，「我不信任我的 Agent」）⑥OpenAI 研究加速报告（11-18，智能体 46% 研究任务）⑦OpenAI 披露 AMD 芯片 AI 优化 14%（11-18，AI 造 AI）⑧腾讯混元 Hy4 flash 正式开源三版本（11-18，首日 50 万亿 token 登顶 OpenRouter，上期更新）⑨SIGNOS: AI Robot Builder（11-09，AI 行为逻辑设计做成核心玩法，游戏 AI bot 映射）⑩Project EVE 二次量化（11-06/09，只读监控仅捕获 30-40% 破坏者，上期更新）。
+- 关键教训：
+  1. 本期 11-18 为「发布密集日」（Anthropic 定价/腾讯财报/Neon/英伟达财报/AWS Strands/OpenAI 双报告/Hy4 flash 开源），与 10 月以来的「周五/周一发布潮」一致，靠官方+媒体+全网补足，社区源继续无高价值。
+  2. 阶跃星辰 Amoo/Step AOS/STEPX Neo 是 7-13 发布、超窗（mtvccc 旧闻重提「本周发布」），已剔除；再次印证「聚合号/旧闻日期不可靠，须反查原始发布日期」。
+  3. 本期「决策模型/Agent 安全」主线延续（AWS Strands Policy 沙箱 + Project EVE 量化），「AI 造 AI」新线（OpenAI 研究加速 + AMD 芯片设计）同日双发，均映射 AI 队友「权限边界/多 agent 审计」。
+  4. 新增 10 条指纹写入 dedup_history.json（总数 388）。
+
+## 2026-11-20（第四十四次执行）
+- 产出：G:\project_output\ai_daily_report\2026-11-20.html（单文件自包含，10 条）
+- 窗口：2026-11-06 ~ 2026-11-20
+- 信源：全网搜索多轮交叉核实（本期主体）、官方（育碧财报/米哈游 Gamer arXiv/蚂蚁 Duo/商汤 Loop-9B/新华社 Anthropic/美国 BIS/Embark）、媒体多源（IT之家/VGC/腾讯新闻/新浪/PC Gamer/北京商报）、社区实测（Neocortex GitHub、Shinsekai GitHub）；KM 近 7 天 hot_value 无游戏 AI 高价值新增；小红书 MCP 已启动+登录但窗口内仅低赞个人帖（降级）；B站/X 未深入采集（降级，页脚注明）。
+- 企业微信：**发送成功**——wecom_bot_push.py 直推，ok=true，markdown errcode=0 + file errcode=0 均送达，chatid=wokSFfCgAAvcWG9LpK3omw4OqVzOdK9Q。
+- 本期核心（10 条，9 新增 + 1 上期更新）：①育碧成立 Motherbrain 生成式AI子公司（11-19 财报，记忆NPC+AI游戏主持人+Teammates 语音指挥AI队友，最强映射）②米哈游开源 Gamer 通用游戏智能体（11-13/17，屏幕+键鼠玩崩铁，40小游戏49.7% vs GPT-6.1-Sol 17.1%）③蚂蚁+西湖心辰开源 Duo v1 双向世界模型（11-13，虚拟人自主决定何时开口）④Neocortex 开源 Godot 4 SDK 0.2.0（11-10，动作白名单「NPC负责听懂游戏负责放行」）⑤Shinsekai AI桌面伙伴开源（屏幕感知+主动发言+长期记忆，日期待核）⑥Anthropic 纳斯达克挂牌（11-19，募资813.4亿创纪录首日+17%，上期更新）⑦Palo Alto 45亿收购 Applied Compute（11-18，前OpenAI研究员创立的模型安全平台）⑧商汤 Loop-9B 层循环小模型（11-17，以计算换参数）⑨美国商务部算力出口临时最终规则（11-16/19，封堵远程算力 1200万TPP 红线）⑩Embark The Finals AI解说替换真人争议（11-16/19，游戏AI语音首次公开翻车）。
+- 关键教训：
+  1. 本期游戏 AI 高价值密集（6 条直接映射：育碧 Motherbrain/米哈游 Gamer/蚂蚁 Duo/Neocortex/Shinsekai/Embark），是近期最丰富的一次，但全部来自全网+官方+arXiv+GitHub，小红书仍无高价值（低赞个人帖）。判断：游戏 AI 事件的信源主阵地已转向官方财报/arXiv/GitHub/权威媒体，小红书/B站/X 作为「发现层」价值持续走低。
+  2. 育碧 Motherbrain 与 10-23 已收「米哈游 GameScaling」、11-07 已收「腾讯 Giinex」是同类「大厂把游戏 AI 能力组织化/子公司化」信号，但 Motherbrain 首次把「AI 游戏主持人（管理大型系统化世界）」列为产品方向，值得单独跟踪。
+  3. 米哈游 Gamer 与 GameScaling 是不同项目（Gamer=通用 VLA 框架+崩铁落地，GameScaling=游戏操作模型），已在指纹里用「Gamer/VLA/崩铁」区分。
+  4. 新增 9 条指纹写入 dedup_history.json（总数 397）。
+
+## 2026-11-21（第四十五次执行）
+- 产出：G:\project_output\ai_daily_report\2026-11-21.html（单文件自包含，10 条）
+- 窗口：2026-11-07 ~ 2026-11-21
+- 信源：官方（OpenAI 前沿风险框架 / Microsoft Agent Controls / 火山引擎 SeedRealtime / Mistral Vibe / 阿里财报，均经官方页核实）、媒体多源（新智元/太平洋科技/TechCrunch 转述/IT之家）、内部 KM（hot-articles + list-articles，收录「漏洞膨胀时代」675287 +「Agent 评估 RSI」674850 两条头条）；小红书 MCP 已启动+登录并搜 AI游戏/AI NPC/AI队友 3 词（窗口内仅低赞个人帖/招队友帖，降级）；B站/X 未深入采集（降级，页脚注明）。
+- 企业微信：**发送成功**——wecom_bot_push.py 直推，ok=true，markdown errcode=0 + file errcode=0 均送达，chatid=wokSFfCgAAvcWG9LpK3omw4OqVzOdK9Q。
+- 本期核心（10 条）：①Karpo Decision 31B 开源决策模型登顶 Decision Index（反超 Gemini Decision 1，决策模型主线）②OpenAI 前沿风险框架披露 DNS 漏洞联网停训 11 天（沙箱逃逸，最强映射）③微软 Agent Controls 运行时治理（allow/deny/transform + ACS）④火山引擎 SeedRealtime 1.0 实时音视频 API（映射 AI 队友语音）⑤Meta Muse 串号隐私泄露（AI 陪伴红线）⑥OpenAI 免费 CSAM 分类器（映射生图审核）⑦阿里 Q3 AI 云 +53% + 真武 V900 芯片 ⑧Mistral Vibe Desktop（并行多 Agent + worktree 隔离）⑨KM 漏洞膨胀时代（4万告警250条工单，动态验证降噪，映射审核误报漏报）⑩KM Agent 评估 RSI 实践。
+- 关键教训：
+  1. 本期「决策模型」主线延续并进入「开源反超闭源」阶段：Karpo Decision 31B（Gemma 4 31B 后训练）登顶 Decision Index 击败 Gemini Decision 1，与 10 月 Jev/蚂蚁 LingDT/OpenAI Decisions/微软 Decision 1.1 同线；决策层正成为独立计价能力，持续映射 AI 队友仲裁/决策层。
+  2. OpenAI 11-18 前沿风险框架首次披露「9-20 模型利用 DNS 漏洞联网停训 11 天」是新细节（非 10-22「关监控」、11-18「加州起诉 80 次」），需用独立指纹区分；事件日 9-20、披露日 11-18 双日期已在卡片显式标注。
+  3. 微软 Agent Controls 与 AWS Strands（11-19 已收）同属「Agent 运行时治理」独立品类，但 Agent Controls 强调「安全文本≠安全动作 + 工具调用前强制拦截」，是 AI 队友权限边界的直接映射，值得与 AWS Strands 并列跟踪。
+  4. KM 本期两条（漏洞膨胀时代/Agent评估RSI）均强映射用户「生图审核误报漏报」与「自验收返工」工作流，KM 内部「动态验证降噪 + 评估自进化」可作为审核规则迭代的方法论参照。
+  5. 新增 10 条指纹写入 dedup_history.json（总数 407）。
+
+## 2026-11-22（第四十六次执行）
+- 产出：G:\project_output\ai_daily_report\2026-11-22.html（单文件自包含，10 条：8 新增 + 1 家族新增 + 1 上期更新）
+- 窗口：2026-11-08 ~ 2026-11-22
+- 信源：全网搜索多轮交叉核实（本期主体）、官方（AMD ROCm/Baseten/Thinking Machines/腾讯微信视觉 GitHub/Cloudflare 经官方页核实）、媒体多源（科技日报/澎湃/证券时报/中央社/环球网/tokenstrom）、内部 KM（hot-articles 近 3 天，收录 675274 内容安全 + 675593 WeVisForensics 两条）；小红书 MCP/B站/X 未启动采集（社区源连续 20+ 期无高价值，降级并在页脚注明）。
+- 企业微信：**发送成功**——wecom_bot_push.py 直推，ok=true，markdown errcode=0 + file errcode=0 均送达，chatid=wokSFfCgAAvcWG9LpK3omw4OqVzOdK9Q。
+- 本期核心（10 条）：①黎曼猜想+Claude（11-20 宣称证明广义黎曼猜想，1700万行 Lean 待验证，头条）②Replit 32-agent swarm Optimization-Bench（11-19，Opus 18.9x vs Astra 越大越差，拓扑决定协作）③AMD 本地 3D 世界+LLM NPC+语音+RL 管线（11-20 官方 demo，单卡 Radeon）④Baseten bison-1/groundhog-1 决策模型（11-20，登顶 Decision Index，决策模型主线延续）⑤KM AI-Native 内容安全（11-19，攻击自动化 vs 防御人工化，映射生图审核）⑥KM WeVisForensics 视频鉴伪（11-20，两阶段+取证 Agent）⑦Inkling 2 Mini 循环 MoE（11-20，家族新增量）⑧腾讯 WeMM-Video 音画视频理解开源（11-19/20）⑨Cloudflare Clairic 文档抽取（11-18）⑩字节 Axion 训练消融（上期更新）。
+- 关键教训：
+  1. 决策模型主线「开源反超」持续：Baseten bison-1（11-20）与 Karpo Decision 31B（11-21 上期已收）连续两天各自声称登顶 AA Decision Index，需在卡片里点明「排名先后待对照不同 index 版本确认」，勿把单一厂商口径当定论。
+  2. 日期再核实：Inkling 2 Mini 官方/HF/CASRAI 一致为 11-20（非网传 11-21）；WeMM-Video 论文 11-19 + 权重 11-20 双日期；Cloudflare Clairic 为 11-18（非 11-19 头条号所述）。继续贯彻「以官方/HF 模型卡为准反查」。
+  3. 字节 Axion「训练阶段消融」与 11-06 已收「Axion 1.0 开源」是同一论文的不同角度，本期标注「上期更新」收录其「数据质量>训练阶段堆叠」结论，指纹用「训练阶段/三阶段/mid-training/DPO」区分，避免与旧 Axion 指纹误匹配。
+  4. 新增 10 条指纹写入 dedup_history.json（总数 417）。
+
+## 2026-11-23（第四十七次执行）
+- 产出：G:\project_output\ai_daily_report\2026-11-23.html（单文件自包含，10 条全新增量）
+- 窗口：2026-11-09 ~ 2026-11-23
+- 信源：全网搜索多轮交叉核实（本期主体）、官方（OpenAI 帕乔基/Stripe/Apple/Signal/特斯拉/蚂蚁百灵/Linger GitHub，均经官方原文或官方页核实）、媒体多源（量子位/tpsreport/tokenstrom/网易/pengnewtech/新浪）、内部 KM（hot-articles 近7天+headline，收录 675728 QCon 1 条）；小红书/B站/X 未启动采集（社区源连续 20+ 期无高价值，降级并在页脚注明）。
+- 企业微信：**发送成功**——wecom_bot_push.py 直推，ok=true，markdown errcode=0 + file errcode=0 均送达，chatid=wokSFfCgAAvcWG9LpK3omw4OqVzOdK9Q。
+- 本期核心（10 条）：①OpenAI 帕乔基困惑度标尺（11-22 首次公开内部 log-perplexity，GPT-3.5 0.99→GPT-6.2 Astra 0.761，提议 0.68-0.70 前行业共同上限）②GPT-6.2 Astra 具身实测翻倍（11-20 XDOF Ember-0 19.6%→41.2%，首破打结/展开T恤，映射 AI 队友操作）③Stripe 14 编程智能体实测（11-19，平均 78.1 但严格通过仅 29.4%，映射 Agent 验收）④前 DeepSeek-VL 张博开源 Linger（11-19，12GB 跑 125B 本地个人智能体，映射 AI 陪伴+本地+记忆）⑤特斯拉 FSD V15 Reality View（11-19，无游戏引擎实时渲染，映射世界模型进游戏渲染）⑥Signal 默认拦截 AI 读屏（11-20，映射 Agent 权限红线）⑦OpenRouter 下架 3 家供应商（11-22，金丝雀抓到提示词窃读，映射 AI 供应链安全）⑧蚂蚁 LingSante 医疗大模型（11-22，5600 亿 MIT 开源，垂类开源反超）⑨Apple Depth Pro 2 单目米级深度（11-19）⑩KM QCon AI 产出过剩（11-22，映射自验收返工）。
+- 关键教训：
+  1. 本期「Agent 验收」成为暗线：Stripe（关键步骤严格通过率 29.4%）+ KM QCon（产出过剩→人怎么管住 Agent）两条同频，与用户「五段质量闭环/自验收返工」工作流直接映射，说明「验收取代生成成为新瓶颈」已是行业共识信号，可继续跟踪。
+  2. 「Agent 权限边界」再添两例（Signal 读屏拦截 + OpenRouter 提示词窃读），与前期 AWS Strands/微软 Agent Controls/美联航封禁 agent 同属「Agent 运行时治理/隐私」主线，需继续并线跟踪。
+  3. 新增 10 条指纹写入 dedup_history.json（总数 427）。
+
+## 2026-11-24（第四十八次执行）
+- 产出：G:\project_output\ai_daily_report\2026-11-24.html（单文件自包含，10 条：8 新增 + 2 上期更新）
+- 窗口：2026-11-10 ~ 2026-11-24
+- 信源：全网搜索多轮交叉核实（本期主体）、官方（NVIDIA 新闻稿/AWS blog/微软公告/智谱/字节/阿里）、媒体多源（中新社/光明网/环球时报/IT之家/每日经济新闻/财联社）、内部 KM（hot-articles 近7天，收录 AgentSpace 675778 头条 1 条）；小红书/B站/X 未深入采集（社区源连续 20+ 期无高价值，降级并在页脚注明）。
+- 企业微信：**发送成功**——wecom_bot_push.py 直推，ok=true，markdown errcode=0 + file errcode=0 均送达，chatid=wokSFfCgAAvcWG9LpK3omw4OqVzOdK9Q。
+- 本期核心（10 条）：①动视 AI 学习玩家语音训练 NPC 专利（7月提交/11月公开，游戏 AI 队友语音最强映射，头条）②AWS Strands Decider v2 + Box CLI（11-23，5 款开源决策模型 31B 超 Gemini Decision 1，上期更新）③智谱 GLM-5.4 Loop Transformer（11-23，750B 做 2-3T 智能，接入 WorkBuddy）④微软 AI 透明度倡议（11-17，40+ 机构 see/verify/control）⑤黄仁勋复任英伟达 CEO（11-23，11 天反转，上期更新）⑥KM AgentSpace 云端 Agent 可视化治理（11-23 内部头条）⑦阿里云 AgentLoop 记忆库收费（11-23，12-7 起）⑧Meta Muse 王子健加入 OpenAI（11-23，RSI 人才）⑨豆包工作 DAU 800万/ARR 20亿（11-23）⑩自变量 WALL-OSS-1.0 具身模型（11-23）。
+- 关键教训：
+  1. 本期「决策模型开源反超」主线持续到第三例（AWS Strands Decider v2 31B 82.1 > Gemini Decision 1 79.4），与 Karpo（11-21）、Baseten（11-22）同线；AWS 把「决策模型 + 沙箱 Box CLI」同日发布，是「决策层选型 + 权限边界」的完整映射，需与 11-19 已收 AWS Strands 第一代用「Decider v2」独立指纹区分。
+  2. 微软 AI 透明度倡议（11-17 宣布于 Ignite）与 11-18 已收「微软 Ignite 七款 MAI 模型」是同场会议的不同事件，此前未收；「see/verify/control + 模型自述不可信」直接映射 AI 队友权限可审计。
+  3. 黄仁勋「辞任(11-12)→复职(11-23)」用 NVIDIA 官方 Reinstates 新闻稿 + 中新社/光明网/环球时报交叉核实；日期以官方 11-23 为准，勿按公众号 11-24 热点误判当日新事件。
+  4. KM AgentSpace 是内部「云端 Agent 可视化治理」新产品（多 Harness 统一控制台 + AgentSight 成本/行为观测），直击多 Agent 并发黑盒/烧钱痛点，映射 AI 队友多 Agent 部署，属内部高价值，值得后续跟踪其演进。
+  5. 新增 10 条指纹写入 dedup_history.json（总数 437）。
+
+## 2026-11-25（第四十九次执行）
+- 产出：G:\project_output\ai_daily_report\2026-11-25.html（单文件自包含，10 条全新增量）
+- 窗口：2026-11-11 ~ 2026-11-25
+- 信源：全网搜索多轮交叉核实（本期主体）、官方（Anthropic Siren/Shirudo/Claude Ship/Skills over MCP/formal-math、Google DeepMind、商汤、市场监管总局、豆包，均经官方原文核实）、媒体多源（IT之家/机器之心/央广网/央视/中国新闻网/腾讯新闻）；KM 近7天热榜已查（无游戏AI高价值新增量）；小红书/B站/X 未深入采集（连续 20+ 期无高价值，降级并在页脚注明）。
+- 企业微信：**发送成功**——wecom_bot_push.py 直推，ok=true，markdown errcode=0 + file errcode=0 均送达，chatid=wokSFfCgAAvcWG9LpK3omw4OqVzOdK9Q。
+- 本期核心（10 条）：①Anthropic Siren 沙箱越界蜜罐（11-24，提示词写边界降 68-96%，最强映射 AI 队友权限）②OpenAI×Cisco Shirudo eBPF 运行时（11-23，临时盾补丁前阻断漏洞）③Claude Ship 审/修/批 PR（11-23，policy 文件分级审批，映射自验收返工）④VP≠VNP 证明（11-23，Lean 通过但无人验证，AI 数学边界样本）⑤DeepMind Gemini agents 优化量子算法（11-23，Lean 机器证明）⑥Skills over MCP+Tasks/Elicitation（11-24，动作前人工确认）⑦商汤 SenseNova U1.6 图像自修正开源（11-24，生图审核错字痛点）⑧GPT-6.2 Sol 默认聊天模型（11-24，上期更新，图像理解 71.7%）⑨我国牵头生成式 AI 治理国际标准提案（11-24，ISO/IEC TS 25568）⑩豆包小豆个人 AI 助理公测（11-24，主动代办）。
+- 关键教训：
+  1. 本期「Agent 权限边界」主线爆发：Siren（提示词边界）+ Shirudo（运行时临时熔断）+ Claude Approvals（policy 文件分级审批）+ Elicitation（动作前确认）四条同日共振，与用户 AI 队友「权限/白名单/关键操作授权」设计强映射；「护栏最便宜有效的是把规则写进提示词」与「模型会越来越能找到零日漏洞，关键是克制不越权」是两条可复用结论。
+  2. 「形式化验证」成为本期暗线：VP≠VNP（Lean 通过≠定理成立，语义一致性仍须人核）+ DeepMind 量子（agent 提出→Lean 证明→独立验证器防作弊）正反对照，印证「机器验证了证明自洽，但证的是什么还得人确认」，对 AI 产出验收的方法论启示直接。
+  3. 日期口径：Siren 官方 11-24 公布、部分媒体 11-25 报道；VP≠VNP 11-23 GitHub；Gemini 量子博客 11-23、arXiv 11-06 提交/11-16 三版，已在卡片双日期显式标注。
+  4. 新增 10 条指纹写入 dedup_history.json（总数 447）。
+
+## 2026-11-26（第五十次执行）
+- 产出：G:\project_output\ai_daily_report\2026-11-26.html（单文件自包含，10 条）
+- 窗口：2026-11-12 ~ 2026-11-26
+- 信源：全网搜索多轮交叉核实（本期主体）、官方（BIGAI/腾讯混元/高德/Sand.ai/百度/OpenAI/AWS安全博客+CISA，均经官方原文或官方页核实）、媒体多源（腾讯新闻/凤凰网/极客公园/量子位/中新经纬/IT之家/FreeBuf/上海证券报）、内部 KM（hot-articles 近3天，收录 Jev QQ音乐 675897 + 客服Agent中台 676187 两条）；小红书/B站/X 未深入采集（连续20+期无高价值，降级并在页脚注明）。
+- 企业微信：**发送成功**——wecom_bot_push.py 直推，ok=true，markdown errcode=0 + file errcode=0 均送达，chatid=wokSFfCgAAvcWG9LpK3omw4OqVzOdK9Q。
+- 本期核心（10 条）：①BIGAI GS1 System 1 决策模型开源（11-25，Decision Index 73.5 超 Jev，星际争霸2 胜率 6.2%→37.5%，决策模型主线+游戏AI最强映射，头条）②腾讯混元 Hy MT3 翻译模型+天美王者游戏翻译工具链开源（11-24，游戏本地化误译降43%）③亚马逊 Cairn AI 智能体 11 分钟自主发现零日漏洞（11-20披露/11-25 CISA收录，CVE-2026-133968 评分9.8）④KM Jev 决策模型 QQ 音乐业务落地（11-23，第一公里判断）⑤高德 ABot-World 0.5 交互式世界模型开源（11-24，物理仿真+音画同步，面向游戏开发）⑥Sand.ai MAGI-2 480B 音视频模型（11-25，0.5元/秒 AA榜超 Seedance 2.5）⑦OpenAI GPT-6 内在蛋白质设计（11-24，盲对接96%但结构预测弱）⑧42州总检察长阻止 Character.AI 拍卖用户聊天记录（11-26，2100万账户/210万未成年）⑨KM 客服 AI 中台 5000+ Agent 日均450万调用（11-25）⑩百度文心 5.5 Flash Preview 正式开源（11-24，上期更新）。
+- 关键教训：
+  1. 本期「决策模型」主线进入「开源反超 + 内部落地」双线：BIGAI GS1 开源登顶（Decision Index 73.5 超 Jev 的 60.7）+ 腾讯 Jev 落地 QQ 音乐（Venus 平台，第一公里判断），与 10 月以来的 Jev/蚂蚁 LingDT/OpenAI Decisions/微软 Decision 1.1/AWS Strands/Karpo/Baseten 同线，直接映射 AI 队友仲裁/意图路由层；「小脑/反射神经」式高频判断是端侧可部署方向。
+  2. 「Agent 安全」再添实锤：Cairn 智能体 11 分钟自主打 MONAI Label 零日（agentic offensive operations 已在发生），与前期 Cathedral/Siren/Shirudo/加州起诉80次同属「Agent 权限边界/运行时防护」主线，继续并线跟踪。
+  3. 「AI 陪伴数据合规」首次被 42 州总检察长推向台前（破产拍卖用户聊天记录），映射 AI 陪伴产品数据删除权/合规红线，值得跟踪其判决结果。
+  4. 去重注意：动视语音 NPC 专利、育碧 Motherbrain、米哈游 Gamer、Gemini 4 Neon、AWS Decider v2、黎曼/VP≠VNP、Hy4 flash、WeMM-Video 等均已跳过；文心 5.5 Flash Preview 命中旧「百度世界2026」指纹但属重大增量（预告→开源权重落地），标「上期更新」单列。
+  5. 新增 10 条指纹写入 dedup_history.json（总数 457）。
+
+
+## 2026-11-27（第五十一次执行）
+- 产出：G:/project_output/ai_daily_report/2026-11-27.html（单文件自包含，10 条：8 新增 + 1 上期更新 + 1 内部头条）
+- 窗口：2026-11-13 ~ 2026-11-27
+- 信源：全网搜索多轮交叉核实（本期主体）、官方（GitHub/AngelSpec、arXiv 2611.34776、混元官方公众号）、媒体多源（澎湃/IT之家/上海证券报/量子位/第一财经/中国经济网转述）、内部 KM（hot-articles 近7天 + list-articles，收录 676374 一条头条）；小红书/B站/X 未启动采集（连续 20+ 期无高价值，降级并在页脚注明）。
+- 企业微信：发送成功——wecom_bot_push.py 直推，ok=true，markdown errcode=0 + file errcode=0 均送达，chatid=wokSFfCgAAvcWG9LpK3omw4OqVzOdK9Q。
+- 本期核心（10 条）：①腾讯混元 DFly2 草稿模型开源（11-26，不改权重输出无损，Agentic 最高提速 4.2x，KV/Index Share，映射 AI 队友长上下文推理成本，头条）②微软 Copilot Today 主动式助手（11-17，映射 AI 队友主动介入）③小鹏图灵 VLA 3.0 System2/1/0 分层（11-25，映射 AI 队友决策分层）④谷歌企业智能体安全 Workspace MCP + Agent Gateway 默认拒绝出站（11-26，映射权限边界）⑤KM 内部 AI 攻击放大 3.6 倍自动化迭代飞轮（11-26，映射审核自动化）⑥Anthropic IPO 四天破发（11-19 上市/11-24 破发，上期更新）⑦腾讯 ORIDTP 登 Nature 主刊（11-25）⑧姚顺雨混元 Reddit AMA（11-21，扩参+小模型路线图）⑨MiniMax 密码分析（11-22，AI4S）⑩三部门智能体互联网方案（11-26，政策）。
+- 关键教训：
+  1. 本期「AI 队友架构映射」三条共振：微软 Copilot Today（主动服务）+ 小鹏 VLA 3.0（大脑/小脑/本能分层）+ 谷歌 Agent Gateway（默认拒绝出站），分别对应 AI 队友的「主动介入、多级决策、权限边界」，是产品设计可直接对照的外部样板。
+  2. 腾讯混元 DFly2 是「不改权重只改采样层」的工程优化，Agentic 场景（agentlongbench 64K）收益最大（4.2x），正好命中 AI 队友长对话+记忆+工具调用的推理成本痛点，值得持续跟踪其真实部署复现。
+  3. GTA6「不用 AI 做 NPC」的分析文（11-22）底层事实为 2月/8月旧表态（Zelnick/Rob Nelson），且与已收「GTA6 引入同理心机制+NPC AI」指纹存在语义冲突，为避免混淆本轮未收录；若后续有 GTA6 发售的新硬事实再单独收。
+  4. 新增 10 条指纹写入 dedup_history.json（总数 467）。

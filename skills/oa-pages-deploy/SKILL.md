@@ -129,6 +129,6 @@ agent_created: true
 
 ## Verification
 
-- API 返回 200 且 response 包含 `url` 字段即为成功
+- API 返回成功的 2xx 状态且 response 确认网站创建成功、包含 `url` 字段即为成功；不要仅接受 200。若本地断言报错但服务器已返回创建成功及站点 URL，不要重复 POST，新建站点已经完成。
 - 可通过返回的 URL 在浏览器中验证（需有对应权限）
 - 管理后台 `https://pages.woa.com/admin/<domain>` 可查看和修改配置

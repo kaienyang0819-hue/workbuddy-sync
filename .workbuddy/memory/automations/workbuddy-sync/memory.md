@@ -73,6 +73,14 @@
 - 数量校验：repo skills 65 = local skills 65；project dirs 9（repo 7 个项目）
 - 小问题：提交信息 hostname 为空（Bash 环境下 `$COMPUTERNAME` 未展开），不影响正确性
 
+### 2026-11-27 18:00
+- 结果：**成功**，提交 `dd894df`，27 个文件变更（+1001/-110）；HEAD = origin/main = dd894df，工作区干净、无 stash
+- **执行方式恢复直连**：本次用户指定命令 `powershell -ExecutionPolicy Bypass -File "G:\workbuddy-sync\sync.ps1" sync` 在 PowerShell 工具中**直接执行成功**（18:01:00–18:01:11，约 11s）。从 Bash 调 powershell 仍被安全策略拒绝（提示改用 PowerShell 工具），但 PowerShell 工具内 `powershell -File` 已不再受执行策略拦截——2026-10-30/11-13 的分段方案暂不需要，后续优先尝试直连命令，被拒再退回分段
+- Pull：Pulled latest（上次同步 11-13）；Scatter 65 skills + 7 projects（0 项需更新）；Gather 65 skills + 9 项目子目录
+- 数量校验：repo skills 65 = local skills 65；project dirs 9（repo 7 个项目）
+- 本次变更亮点：workclaw 补齐 W47/W48 周报与 11/16–11/27 每日记忆；km-ai、多个 automation 记忆刷新；`full-cycle-workflow/experience.md` 大幅扩充（+135）；新增 `project_output/memory/PENDING_REVIEW.md` 与平台记忆 .bak
+- 中文 skill 名 `ima笔记` 在日志中显示为乱码 `ima±Ê¼Ç`（控制台编码问题），实际目录正常，不影响同步
+
 ## 备注
 - skills 数量已从 54 增至 62（2026-10-30），repo 与 local 保持完全一致
 - 定时任务定义自 2026-10-30 起纳入同步（global/automation-backups + global/automations）

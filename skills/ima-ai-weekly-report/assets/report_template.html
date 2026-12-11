@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI观察周报 · {{PERIOD}}</title>
+<style>
+  :root{
+    --ink:#1f2d3d;
+    --ink-2:#43566b;
+    --ink-3:#71849a;
+    --blue:#2a5b8c;
+    --blue-deep:#1b3a5c;
+    --blue-soft:#eef4fa;
+    --line:#dde7f1;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:#f2f6fa;
+    color:var(--ink);
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",Arial,sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  .page{
+    max-width:960px;
+    margin:32px auto 56px;
+    background:#fff;
+    border:1px solid var(--line);
+    border-top:4px solid var(--blue);
+    padding:0 56px 48px;
+    box-shadow:0 2px 18px rgba(27,58,92,.06);
+  }
+  header{padding:28px 0 20px;border-bottom:1px solid var(--line);}
+  h1{font-size:31px;font-weight:600;letter-spacing:.02em;margin:0;color:var(--blue-deep);}
+
+  section.cat{margin:30px 0 0;break-inside:auto;}
+  .cat-head{
+    display:flex;align-items:baseline;gap:12px;
+    border-bottom:2px solid var(--blue);padding:0 0 9px;margin:0 0 6px;
+  }
+  .cat-head h2{font-size:19px;font-weight:600;color:var(--blue-deep);margin:0;letter-spacing:.02em;}
+  .cat-head .count{font-size:12.5px;color:var(--ink-3);}
+
+  article{
+    display:grid;grid-template-columns:34px 1fr;gap:14px;
+    padding:16px 0 15px;border-bottom:1px solid var(--line);
+    break-inside:avoid;
+  }
+  article:last-child{border-bottom:none;}
+  .no{
+    width:28px;height:28px;line-height:28px;text-align:center;
+    background:var(--blue-soft);color:var(--blue);
+    font-size:13px;font-weight:600;border-radius:4px;font-variant-numeric:tabular-nums;
+  }
+  article h3{font-size:16px;font-weight:600;color:var(--ink);margin:1px 0 6px;line-height:1.55;}
+  article p{margin:0;font-size:14px;color:var(--ink-2);line-height:1.85;text-align:justify;}
+  @media (max-width:720px){
+    .page{margin:0;padding:0 20px 32px;border:none;}
+    h1{font-size:25px;}
+    article{grid-template-columns:28px 1fr;gap:10px;}
+  }
+  @media print{
+    body{background:#fff;font-size:12.5px;}
+    .page{max-width:none;margin:0;border:none;box-shadow:none;padding:0 12mm;}
+    section.cat{break-inside:auto;}
+    .cat-head{break-after:avoid;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>AI观察周报 · {{PERIOD}}</h1>
+  </header>
+
+  <!-- 按分类顺序重复 section；无内容的分类整节不出现。条数与 article 数一致，编号全文连续。 -->
+  <section class="cat">
+    <div class="cat-head"><h2>{{CATEGORY}}</h2><span class="count">{{COUNT}} 条</span></div>
+    <!-- 按条目数重复 article -->
+    <article>
+      <div class="no">{{NO}}</div>
+      <div>
+        <h3>{{SUMMARY_TITLE}}</h3>
+        <p>{{SUMMARY_TEXT}}</p>
+      </div>
+    </article>
+  </section>
+
+</div>
+</body>
+</html>

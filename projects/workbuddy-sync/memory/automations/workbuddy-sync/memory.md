@@ -81,6 +81,15 @@
 - 本次变更亮点：workclaw 补齐 W47/W48 周报与 11/16–11/27 每日记忆；km-ai、多个 automation 记忆刷新；`full-cycle-workflow/experience.md` 大幅扩充（+135）；新增 `project_output/memory/PENDING_REVIEW.md` 与平台记忆 .bak
 - 中文 skill 名 `ima笔记` 在日志中显示为乱码 `ima±Ê¼Ç`（控制台编码问题），实际目录正常，不影响同步
 
+### 2026-12-11 18:00
+- 结果：**成功**，提交 `492143b`，32 个文件变更（+1522/-117）；HEAD = origin/main = 492143b，工作区干净、无 stash
+- 执行方式：用户指定命令 `powershell -ExecutionPolicy Bypass -File "G:\workbuddy-sync\sync.ps1" sync` 在 PowerShell 工具中直连成功（18:01:04–18:01:17，约 13s），延续 11-27 的直连路径；后续继续优先直连
+- Pull：stash → pull --rebase → pop，无冲突（上次同步 11-27）
+- Scatter：repo→local 分发 65 skills、7 projects；`ima笔记` 因控制台编码显示 `ima±Ê¼Ç` 被判为 NEW 并重分发（实际目录正常）
+- Gather：local→repo 收集 66 skills、9 个项目子目录；**新增 1 个 skill**：`ima-ai-weekly-report`（SKILL.md + rules + 模板 + 2 个脚本）
+- 其他变更亮点：workclaw 补 W49/W50 周报与 11/27–12/09 每日记忆；others 补 12/07–12/11 记忆与 3 个 automation 记忆；`full-cycle-workflow/experience.md` 再扩充 +129；新增 project_output 侧 workbuddy memory
+- 数量校验：repo skills 66 = local skills 66（一致）；project dirs 9（repo 7 个项目）
+
 ## 备注
 - skills 数量已从 54 增至 62（2026-10-30），repo 与 local 保持完全一致
 - 定时任务定义自 2026-10-30 起纳入同步（global/automation-backups + global/automations）
